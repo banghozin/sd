@@ -1,6 +1,28 @@
 {
   "trades": [
     {
+      "id": "dart-20261130001437",
+      "name": "배일택",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 6052,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130001437"
+    },
+    {
+      "id": "dart-20261130001458",
+      "name": "임호철",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 3213,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130001458"
+    },
+    {
       "id": "dart-20261130000243",
       "name": "박상수",
       "position": "상무",
@@ -10,6 +32,28 @@
       "action": "BUY",
       "filedAt": "2026-11-30",
       "rceptNo": "20261130000243"
+    },
+    {
+      "id": "dart-20261130001419",
+      "name": "최준헌",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1938,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130001419"
+    },
+    {
+      "id": "dart-20261130001537",
+      "name": "최준헌",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": -1848,
+      "action": "SELL",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130001537"
     },
     {
       "id": "dart-20261130000003",
@@ -43,6 +87,17 @@
       "action": "BUY",
       "filedAt": "2026-11-30",
       "rceptNo": "20261130000029"
+    },
+    {
+      "id": "dart-20261130001648",
+      "name": "장채명",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1139,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130001648"
     },
     {
       "id": "dart-20261130000607",
@@ -89,85 +144,30 @@
       "rceptNo": "20261130000195"
     },
     {
-      "id": "dart-20261130000128",
-      "name": "우용하",
+      "id": "dart-20261130001662",
+      "name": "김효중",
       "position": "상무",
       "stock": "삼성전자",
       "amountKRW": 0,
-      "shareDelta": 638,
+      "shareDelta": 715,
       "action": "BUY",
       "filedAt": "2026-11-30",
-      "rceptNo": "20261130000128"
+      "rceptNo": "20261130001662"
     },
     {
-      "id": "dart-20261130000101",
-      "name": "이철목",
+      "id": "dart-20261130001644",
+      "name": "한상호",
       "position": "상무",
       "stock": "삼성전자",
       "amountKRW": 0,
-      "shareDelta": 627,
+      "shareDelta": 663,
       "action": "BUY",
       "filedAt": "2026-11-30",
-      "rceptNo": "20261130000101"
-    },
-    {
-      "id": "dart-20261130000001",
-      "name": "오승재",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 465,
-      "action": "BUY",
-      "filedAt": "2026-11-30",
-      "rceptNo": "20261130000001"
-    },
-    {
-      "id": "dart-20261130000988",
-      "name": "이동복",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 364,
-      "action": "BUY",
-      "filedAt": "2026-11-30",
-      "rceptNo": "20261130000988"
-    },
-    {
-      "id": "dart-20261130000500",
-      "name": "최명환",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 147,
-      "action": "BUY",
-      "filedAt": "2026-11-30",
-      "rceptNo": "20261130000500"
-    },
-    {
-      "id": "dart-20261127000848",
-      "name": "황진호",
-      "position": "상무",
-      "stock": "삼성E&A",
-      "amountKRW": 0,
-      "shareDelta": 6058,
-      "action": "BUY",
-      "filedAt": "2026-11-27",
-      "rceptNo": "20261127000848"
-    },
-    {
-      "id": "dart-20261127000959",
-      "name": "김현진",
-      "position": "부사장",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 2230,
-      "action": "BUY",
-      "filedAt": "2026-11-27",
-      "rceptNo": "20261127000959"
+      "rceptNo": "20261130001644"
     }
   ],
-  "fetchedAt": "2026-11-30T06:18:18.228Z",
-  "inspected": 5405,
-  "matched": 5386,
+  "fetchedAt": "2026-11-30T12:18:07.017Z",
+  "inspected": 4853,
+  "matched": 4834,
   "source": "DART OpenAPI elestock.json"
 }
