@@ -1,6 +1,17 @@
 {
   "trades": [
     {
+      "id": "dart-20261130000243",
+      "name": "박상수",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 2372,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130000243"
+    },
+    {
       "id": "dart-20261130000003",
       "name": "문종근",
       "position": "상무",
@@ -34,6 +45,72 @@
       "rceptNo": "20261130000029"
     },
     {
+      "id": "dart-20261130000607",
+      "name": "심지혜",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1109,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130000607"
+    },
+    {
+      "id": "dart-20261130000893",
+      "name": "장종각",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 998,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130000893"
+    },
+    {
+      "id": "dart-20261130000783",
+      "name": "문혜경",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 770,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130000783"
+    },
+    {
+      "id": "dart-20261130000195",
+      "name": "이재훈",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 746,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130000195"
+    },
+    {
+      "id": "dart-20261130000128",
+      "name": "우용하",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 638,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130000128"
+    },
+    {
+      "id": "dart-20261130000101",
+      "name": "이철목",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 627,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130000101"
+    },
+    {
       "id": "dart-20261130000001",
       "name": "오승재",
       "position": "상무",
@@ -43,6 +120,28 @@
       "action": "BUY",
       "filedAt": "2026-11-30",
       "rceptNo": "20261130000001"
+    },
+    {
+      "id": "dart-20261130000988",
+      "name": "이동복",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 364,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130000988"
+    },
+    {
+      "id": "dart-20261130000500",
+      "name": "최명환",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 147,
+      "action": "BUY",
+      "filedAt": "2026-11-30",
+      "rceptNo": "20261130000500"
     },
     {
       "id": "dart-20261127000848",
@@ -65,109 +164,10 @@
       "action": "BUY",
       "filedAt": "2026-11-27",
       "rceptNo": "20261127000959"
-    },
-    {
-      "id": "dart-20261127001284",
-      "name": "하찬효",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 2145,
-      "action": "BUY",
-      "filedAt": "2026-11-27",
-      "rceptNo": "20261127001284"
-    },
-    {
-      "id": "dart-20261127000388",
-      "name": "문창성",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 1624,
-      "action": "BUY",
-      "filedAt": "2026-11-27",
-      "rceptNo": "20261127000388"
-    },
-    {
-      "id": "dart-20261127001578",
-      "name": "이종주",
-      "position": "리더",
-      "stock": "NAVER",
-      "amountKRW": 0,
-      "shareDelta": -1396,
-      "action": "SELL",
-      "filedAt": "2026-11-27",
-      "rceptNo": "20261127001578"
-    },
-    {
-      "id": "dart-20261127000004",
-      "name": "정민용",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 647,
-      "action": "BUY",
-      "filedAt": "2026-11-27",
-      "rceptNo": "20261127000004"
-    },
-    {
-      "id": "dart-20261127001860",
-      "name": "조태훈",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 543,
-      "action": "BUY",
-      "filedAt": "2026-11-27",
-      "rceptNo": "20261127001860"
-    },
-    {
-      "id": "dart-20261127000021",
-      "name": "김봉수",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 531,
-      "action": "BUY",
-      "filedAt": "2026-11-27",
-      "rceptNo": "20261127000021"
-    },
-    {
-      "id": "dart-20261127002010",
-      "name": "조용선",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 487,
-      "action": "BUY",
-      "filedAt": "2026-11-27",
-      "rceptNo": "20261127002010"
-    },
-    {
-      "id": "dart-20261127001233",
-      "name": "이응규",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 472,
-      "action": "BUY",
-      "filedAt": "2026-11-27",
-      "rceptNo": "20261127001233"
-    },
-    {
-      "id": "dart-20261127001600",
-      "name": "오성권",
-      "position": "리더",
-      "stock": "NAVER",
-      "amountKRW": 0,
-      "shareDelta": -305,
-      "action": "SELL",
-      "filedAt": "2026-11-27",
-      "rceptNo": "20261127001600"
     }
   ],
-  "fetchedAt": "2026-11-30T00:18:33.406Z",
-  "inspected": 5396,
-  "matched": 5377,
+  "fetchedAt": "2026-11-30T06:18:18.228Z",
+  "inspected": 5405,
+  "matched": 5386,
   "source": "DART OpenAPI elestock.json"
 }
