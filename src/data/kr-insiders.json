@@ -1,6 +1,17 @@
 {
   "trades": [
     {
+      "id": "dart-20261201000270",
+      "name": "LG화학",
+      "position": "-",
+      "stock": "LG에너지솔루션",
+      "amountKRW": 0,
+      "shareDelta": -7949124,
+      "action": "SELL",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000270"
+    },
+    {
       "id": "dart-20261201000148",
       "name": "한희구",
       "position": "상무",
@@ -32,6 +43,17 @@
       "action": "BUY",
       "filedAt": "2026-12-01",
       "rceptNo": "20261201000015"
+    },
+    {
+      "id": "dart-20261201000315",
+      "name": "박현아",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1720,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000315"
     },
     {
       "id": "dart-20261201000101",
@@ -122,6 +144,17 @@
       "rceptNo": "20261201000136"
     },
     {
+      "id": "dart-20261201000371",
+      "name": "최정현",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 362,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000371"
+    },
+    {
       "id": "dart-20261201000168",
       "name": "이상원",
       "position": "상무",
@@ -131,43 +164,10 @@
       "action": "BUY",
       "filedAt": "2026-12-01",
       "rceptNo": "20261201000168"
-    },
-    {
-      "id": "dart-20261201000013",
-      "name": "조경",
-      "position": "상무",
-      "stock": "삼성에스디에스",
-      "amountKRW": 0,
-      "shareDelta": 300,
-      "action": "BUY",
-      "filedAt": "2026-12-01",
-      "rceptNo": "20261201000013"
-    },
-    {
-      "id": "dart-20261201000007",
-      "name": "SONG JOOYOUNG",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 293,
-      "action": "BUY",
-      "filedAt": "2026-12-01",
-      "rceptNo": "20261201000007"
-    },
-    {
-      "id": "dart-20261201000050",
-      "name": "오하나",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 287,
-      "action": "BUY",
-      "filedAt": "2026-12-01",
-      "rceptNo": "20261201000050"
     }
   ],
-  "fetchedAt": "2026-12-01T06:16:48.774Z",
-  "inspected": 5438,
-  "matched": 5419,
+  "fetchedAt": "2026-12-01T12:18:24.782Z",
+  "inspected": 4876,
+  "matched": 4857,
   "source": "DART OpenAPI elestock.json"
 }
