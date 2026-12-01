@@ -1,6 +1,83 @@
 {
   "trades": [
     {
+      "id": "dart-20261201000003",
+      "name": "길민선",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1874,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000003"
+    },
+    {
+      "id": "dart-20261201000015",
+      "name": "박대우",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1815,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000015"
+    },
+    {
+      "id": "dart-20261201000004",
+      "name": "형승용",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 961,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000004"
+    },
+    {
+      "id": "dart-20261201000013",
+      "name": "조경",
+      "position": "상무",
+      "stock": "삼성에스디에스",
+      "amountKRW": 0,
+      "shareDelta": 300,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000013"
+    },
+    {
+      "id": "dart-20261201000007",
+      "name": "SONG JOOYOUNG",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 293,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000007"
+    },
+    {
+      "id": "dart-20261201000010",
+      "name": "최선영",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 90,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000010"
+    },
+    {
+      "id": "dart-20261201000014",
+      "name": "구동한",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 82,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000014"
+    },
+    {
       "id": "dart-20261130001437",
       "name": "배일택",
       "position": "상무",
@@ -87,87 +164,10 @@
       "action": "BUY",
       "filedAt": "2026-11-30",
       "rceptNo": "20261130000029"
-    },
-    {
-      "id": "dart-20261130001648",
-      "name": "장채명",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 1139,
-      "action": "BUY",
-      "filedAt": "2026-11-30",
-      "rceptNo": "20261130001648"
-    },
-    {
-      "id": "dart-20261130000607",
-      "name": "심지혜",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 1109,
-      "action": "BUY",
-      "filedAt": "2026-11-30",
-      "rceptNo": "20261130000607"
-    },
-    {
-      "id": "dart-20261130000893",
-      "name": "장종각",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 998,
-      "action": "BUY",
-      "filedAt": "2026-11-30",
-      "rceptNo": "20261130000893"
-    },
-    {
-      "id": "dart-20261130000783",
-      "name": "문혜경",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 770,
-      "action": "BUY",
-      "filedAt": "2026-11-30",
-      "rceptNo": "20261130000783"
-    },
-    {
-      "id": "dart-20261130000195",
-      "name": "이재훈",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 746,
-      "action": "BUY",
-      "filedAt": "2026-11-30",
-      "rceptNo": "20261130000195"
-    },
-    {
-      "id": "dart-20261130001662",
-      "name": "김효중",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 715,
-      "action": "BUY",
-      "filedAt": "2026-11-30",
-      "rceptNo": "20261130001662"
-    },
-    {
-      "id": "dart-20261130001644",
-      "name": "한상호",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 663,
-      "action": "BUY",
-      "filedAt": "2026-11-30",
-      "rceptNo": "20261130001644"
     }
   ],
-  "fetchedAt": "2026-11-30T18:16:42.592Z",
-  "inspected": 5419,
-  "matched": 5400,
+  "fetchedAt": "2026-12-01T00:18:38.087Z",
+  "inspected": 5426,
+  "matched": 5407,
   "source": "DART OpenAPI elestock.json"
 }
