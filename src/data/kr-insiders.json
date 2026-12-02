@@ -1,6 +1,17 @@
 {
   "trades": [
     {
+      "id": "dart-20261202000255",
+      "name": "이병현",
+      "position": "부사장",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": -1515,
+      "action": "SELL",
+      "filedAt": "2026-12-02",
+      "rceptNo": "20261202000255"
+    },
+    {
       "id": "dart-20261202000050",
       "name": "황이태",
       "position": "상무",
@@ -10,6 +21,28 @@
       "action": "SELL",
       "filedAt": "2026-12-02",
       "rceptNo": "20261202000050"
+    },
+    {
+      "id": "dart-20261202000438",
+      "name": "정다운",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1154,
+      "action": "BUY",
+      "filedAt": "2026-12-02",
+      "rceptNo": "20261202000438"
+    },
+    {
+      "id": "dart-20261202000253",
+      "name": "박우성",
+      "position": "리더",
+      "stock": "NAVER",
+      "amountKRW": 0,
+      "shareDelta": -1053,
+      "action": "SELL",
+      "filedAt": "2026-12-02",
+      "rceptNo": "20261202000253"
     },
     {
       "id": "dart-20261202000003",
@@ -131,43 +164,10 @@
       "action": "BUY",
       "filedAt": "2026-12-01",
       "rceptNo": "20261201000123"
-    },
-    {
-      "id": "dart-20261201000098",
-      "name": "이길성",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 770,
-      "action": "BUY",
-      "filedAt": "2026-12-01",
-      "rceptNo": "20261201000098"
-    },
-    {
-      "id": "dart-20261201000088",
-      "name": "최주원",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 636,
-      "action": "BUY",
-      "filedAt": "2026-12-01",
-      "rceptNo": "20261201000088"
-    },
-    {
-      "id": "dart-20261201000046",
-      "name": "한상욱",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 538,
-      "action": "BUY",
-      "filedAt": "2026-12-01",
-      "rceptNo": "20261201000046"
     }
   ],
-  "fetchedAt": "2026-12-02T06:16:30.249Z",
-  "inspected": 5445,
-  "matched": 5426,
+  "fetchedAt": "2026-12-02T12:18:36.362Z",
+  "inspected": 4882,
+  "matched": 4863,
   "source": "DART OpenAPI elestock.json"
 }
