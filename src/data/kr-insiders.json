@@ -1,7 +1,173 @@
 {
-  "trades": [],
-  "fetchedAt": "2026-12-02T00:21:07.241Z",
-  "inspected": 0,
-  "matched": 0,
+  "trades": [
+    {
+      "id": "dart-20261202000050",
+      "name": "황이태",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": -1167,
+      "action": "SELL",
+      "filedAt": "2026-12-02",
+      "rceptNo": "20261202000050"
+    },
+    {
+      "id": "dart-20261202000003",
+      "name": "이인영",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 755,
+      "action": "BUY",
+      "filedAt": "2026-12-02",
+      "rceptNo": "20261202000003"
+    },
+    {
+      "id": "dart-20261202000059",
+      "name": "김태섭",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 446,
+      "action": "BUY",
+      "filedAt": "2026-12-02",
+      "rceptNo": "20261202000059"
+    },
+    {
+      "id": "dart-20261201000441",
+      "name": "부좌영",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 353,
+      "action": "BUY",
+      "filedAt": "2026-12-02",
+      "rceptNo": "20261201000441"
+    },
+    {
+      "id": "dart-20261201000270",
+      "name": "LG화학",
+      "position": "-",
+      "stock": "LG에너지솔루션",
+      "amountKRW": 0,
+      "shareDelta": -7949124,
+      "action": "SELL",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000270"
+    },
+    {
+      "id": "dart-20261201000148",
+      "name": "한희구",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 2207,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000148"
+    },
+    {
+      "id": "dart-20261201000003",
+      "name": "길민선",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1874,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000003"
+    },
+    {
+      "id": "dart-20261201000015",
+      "name": "박대우",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1815,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000015"
+    },
+    {
+      "id": "dart-20261201000315",
+      "name": "박현아",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1720,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000315"
+    },
+    {
+      "id": "dart-20261201000101",
+      "name": "황이태",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1624,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000101"
+    },
+    {
+      "id": "dart-20261201000004",
+      "name": "형승용",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 961,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000004"
+    },
+    {
+      "id": "dart-20261201000123",
+      "name": "이상희",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 811,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000123"
+    },
+    {
+      "id": "dart-20261201000098",
+      "name": "이길성",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 770,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000098"
+    },
+    {
+      "id": "dart-20261201000088",
+      "name": "최주원",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 636,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000088"
+    },
+    {
+      "id": "dart-20261201000046",
+      "name": "한상욱",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 538,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000046"
+    }
+  ],
+  "fetchedAt": "2026-12-02T06:16:30.249Z",
+  "inspected": 5445,
+  "matched": 5426,
   "source": "DART OpenAPI elestock.json"
 }
