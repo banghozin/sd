@@ -12,6 +12,17 @@
       "rceptNo": "20261203000080"
     },
     {
+      "id": "dart-20261203000318",
+      "name": "황승훈",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 277,
+      "action": "BUY",
+      "filedAt": "2026-12-03",
+      "rceptNo": "20261203000318"
+    },
+    {
       "id": "dart-20261202000449",
       "name": "허련",
       "position": "상무",
@@ -153,21 +164,10 @@
       "action": "BUY",
       "filedAt": "2026-12-01",
       "rceptNo": "20261201000015"
-    },
-    {
-      "id": "dart-20261201000315",
-      "name": "박현아",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 1720,
-      "action": "BUY",
-      "filedAt": "2026-12-01",
-      "rceptNo": "20261201000315"
     }
   ],
-  "fetchedAt": "2026-12-03T06:16:58.020Z",
-  "inspected": 5445,
-  "matched": 5426,
+  "fetchedAt": "2026-12-03T12:18:20.488Z",
+  "inspected": 4875,
+  "matched": 4856,
   "source": "DART OpenAPI elestock.json"
 }
