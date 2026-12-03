@@ -1,6 +1,28 @@
 {
   "trades": [
     {
+      "id": "dart-20261202000449",
+      "name": "허련",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 253,
+      "action": "BUY",
+      "filedAt": "2026-12-03",
+      "rceptNo": "20261202000449"
+    },
+    {
+      "id": "dart-20261203000003",
+      "name": "배순민",
+      "position": "상무",
+      "stock": "삼성에스디에스",
+      "amountKRW": 0,
+      "shareDelta": 100,
+      "action": "BUY",
+      "filedAt": "2026-12-03",
+      "rceptNo": "20261203000003"
+    },
+    {
       "id": "dart-20261202000255",
       "name": "이병현",
       "position": "부사장",
@@ -142,32 +164,10 @@
       "action": "BUY",
       "filedAt": "2026-12-01",
       "rceptNo": "20261201000101"
-    },
-    {
-      "id": "dart-20261201000004",
-      "name": "형승용",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 961,
-      "action": "BUY",
-      "filedAt": "2026-12-01",
-      "rceptNo": "20261201000004"
-    },
-    {
-      "id": "dart-20261201000123",
-      "name": "이상희",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 811,
-      "action": "BUY",
-      "filedAt": "2026-12-01",
-      "rceptNo": "20261201000123"
     }
   ],
-  "fetchedAt": "2026-12-02T18:18:33.442Z",
-  "inspected": 5448,
-  "matched": 5429,
+  "fetchedAt": "2026-12-03T00:16:45.029Z",
+  "inspected": 5449,
+  "matched": 5430,
   "source": "DART OpenAPI elestock.json"
 }
