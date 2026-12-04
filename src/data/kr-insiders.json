@@ -23,17 +23,6 @@
       "rceptNo": "20261203000080"
     },
     {
-      "id": "dart-20261203000402",
-      "name": "김주선",
-      "position": "사장",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": 459,
-      "action": "BUY",
-      "filedAt": "2026-12-03",
-      "rceptNo": "20261203000402"
-    },
-    {
       "id": "dart-20261203000318",
       "name": "황승훈",
       "position": "상무",
@@ -54,17 +43,6 @@
       "action": "BUY",
       "filedAt": "2026-12-03",
       "rceptNo": "20261202000449"
-    },
-    {
-      "id": "dart-20261203000407",
-      "name": "정인철",
-      "position": "담당",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": 100,
-      "action": "BUY",
-      "filedAt": "2026-12-03",
-      "rceptNo": "20261203000407"
     },
     {
       "id": "dart-20261203000003",
@@ -164,10 +142,32 @@
       "action": "SELL",
       "filedAt": "2026-12-01",
       "rceptNo": "20261201000270"
+    },
+    {
+      "id": "dart-20261201000148",
+      "name": "한희구",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 2207,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000148"
+    },
+    {
+      "id": "dart-20261201000003",
+      "name": "길민선",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 1874,
+      "action": "BUY",
+      "filedAt": "2026-12-01",
+      "rceptNo": "20261201000003"
     }
   ],
-  "fetchedAt": "2026-12-04T12:16:54.527Z",
-  "inspected": 5434,
-  "matched": 5415,
+  "fetchedAt": "2026-12-04T18:18:26.734Z",
+  "inspected": 4866,
+  "matched": 4847,
   "source": "DART OpenAPI elestock.json"
 }
