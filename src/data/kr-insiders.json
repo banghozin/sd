@@ -166,8 +166,8 @@
       "rceptNo": "20261201000270"
     }
   ],
-  "fetchedAt": "2026-12-05T00:16:29.383Z",
-  "inspected": 5432,
-  "matched": 5413,
+  "fetchedAt": "2026-12-05T06:16:46.598Z",
+  "inspected": 5430,
+  "matched": 5411,
   "source": "DART OpenAPI elestock.json"
 }
