@@ -1,22 +1,6 @@
 {
   "sectors": [
     {
-      "id": "us-tech",
-      "name": "기술·반도체",
-      "market": "US",
-      "changePct": 1.48,
-      "changePct1d": 1.48,
-      "changePct1w": -3.62,
-      "changePct1m": -3.15,
-      "marketCapBillion": 0,
-      "topTickers": [
-        "AAPL",
-        "MSFT",
-        "NVDA"
-      ],
-      "ticker": "XLK"
-    },
-    {
       "id": "us-comm",
       "name": "통신·미디어",
       "market": "US",
@@ -334,10 +318,10 @@
       "ticker": "228820.KS"
     }
   ],
-  "fetchedAt": "2026-12-09T07:08:16.915Z",
+  "fetchedAt": "2026-12-09T12:08:26.797Z",
   "source": "Yahoo Finance (sector ETF proxies)",
   "count": {
     "total": 22,
-    "success": 22
+    "success": 21
   }
 }
