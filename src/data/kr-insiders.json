@@ -1,6 +1,94 @@
 {
   "trades": [
     {
+      "id": "dart-20261217000387",
+      "name": "유봉석",
+      "position": "CRO",
+      "stock": "NAVER",
+      "amountKRW": 0,
+      "shareDelta": 7000,
+      "action": "BUY",
+      "filedAt": "2026-12-17",
+      "rceptNo": "20261217000387"
+    },
+    {
+      "id": "dart-20261217000575",
+      "name": "안현",
+      "position": "사장",
+      "stock": "SK하이닉스",
+      "amountKRW": 0,
+      "shareDelta": 5762,
+      "action": "BUY",
+      "filedAt": "2026-12-17",
+      "rceptNo": "20261217000575"
+    },
+    {
+      "id": "dart-20261217000401",
+      "name": "김희철",
+      "position": "사내이사/CFO",
+      "stock": "NAVER",
+      "amountKRW": 0,
+      "shareDelta": 3000,
+      "action": "BUY",
+      "filedAt": "2026-12-17",
+      "rceptNo": "20261217000401"
+    },
+    {
+      "id": "dart-20261217000391",
+      "name": "이정안",
+      "position": "리더",
+      "stock": "NAVER",
+      "amountKRW": 0,
+      "shareDelta": -2112,
+      "action": "SELL",
+      "filedAt": "2026-12-17",
+      "rceptNo": "20261217000391"
+    },
+    {
+      "id": "dart-20261217000579",
+      "name": "이강욱",
+      "position": "담당",
+      "stock": "SK하이닉스",
+      "amountKRW": 0,
+      "shareDelta": 1156,
+      "action": "BUY",
+      "filedAt": "2026-12-17",
+      "rceptNo": "20261217000579"
+    },
+    {
+      "id": "dart-20261217000396",
+      "name": "박준성",
+      "position": "리더",
+      "stock": "NAVER",
+      "amountKRW": 0,
+      "shareDelta": 1000,
+      "action": "BUY",
+      "filedAt": "2026-12-17",
+      "rceptNo": "20261217000396"
+    },
+    {
+      "id": "dart-20261217000379",
+      "name": "현동석",
+      "position": "리더",
+      "stock": "NAVER",
+      "amountKRW": 0,
+      "shareDelta": 800,
+      "action": "BUY",
+      "filedAt": "2026-12-17",
+      "rceptNo": "20261217000379"
+    },
+    {
+      "id": "dart-20261217000584",
+      "name": "김경훈",
+      "position": "연구위원",
+      "stock": "SK하이닉스",
+      "amountKRW": 0,
+      "shareDelta": 100,
+      "action": "BUY",
+      "filedAt": "2026-12-17",
+      "rceptNo": "20261217000584"
+    },
+    {
       "id": "dart-20261215000022",
       "name": "국민연금공단",
       "position": "-",
@@ -76,98 +164,10 @@
       "action": "BUY",
       "filedAt": "2026-12-07",
       "rceptNo": "20261207000277"
-    },
-    {
-      "id": "dart-20261207000272",
-      "name": "김준호",
-      "position": "PA전략 성과리더",
-      "stock": "카카오",
-      "amountKRW": 0,
-      "shareDelta": 101,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000272"
-    },
-    {
-      "id": "dart-20261207000266",
-      "name": "장정환",
-      "position": "프로덕트테크보드\n성과리더",
-      "stock": "카카오",
-      "amountKRW": 0,
-      "shareDelta": 101,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000266"
-    },
-    {
-      "id": "dart-20261207000258",
-      "name": "김춘호",
-      "position": "프로덕트테크보드\n 성과리더",
-      "stock": "카카오",
-      "amountKRW": 0,
-      "shareDelta": 101,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000258"
-    },
-    {
-      "id": "dart-20261207000253",
-      "name": "윤종현",
-      "position": "프로덕트테크보드 성과리더",
-      "stock": "카카오",
-      "amountKRW": 0,
-      "shareDelta": 101,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000253"
-    },
-    {
-      "id": "dart-20261207000246",
-      "name": "현동수",
-      "position": "내부감사 성과리더",
-      "stock": "카카오",
-      "amountKRW": 0,
-      "shareDelta": 101,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000246"
-    },
-    {
-      "id": "dart-20261207000292",
-      "name": "장영신",
-      "position": "컴플라이언스운영 성과리더",
-      "stock": "카카오",
-      "amountKRW": 0,
-      "shareDelta": 101,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000292"
-    },
-    {
-      "id": "dart-20261207000300",
-      "name": "주성범",
-      "position": "서비스보안 성과리더",
-      "stock": "카카오",
-      "amountKRW": 0,
-      "shareDelta": 101,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000300"
-    },
-    {
-      "id": "dart-20261207000224",
-      "name": "최동진",
-      "position": "Applied AI Model 성과리더",
-      "stock": "카카오",
-      "amountKRW": 0,
-      "shareDelta": 101,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000224"
     }
   ],
-  "fetchedAt": "2026-12-17T06:16:51.167Z",
-  "inspected": 5415,
-  "matched": 5396,
+  "fetchedAt": "2026-12-17T12:17:12.623Z",
+  "inspected": 5421,
+  "matched": 5402,
   "source": "DART OpenAPI elestock.json"
 }
