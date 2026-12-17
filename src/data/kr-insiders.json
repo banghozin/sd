@@ -23,6 +23,17 @@
       "rceptNo": "20261215000185"
     },
     {
+      "id": "dart-20261209000475",
+      "name": "이상락",
+      "position": "담당",
+      "stock": "SK하이닉스",
+      "amountKRW": 0,
+      "shareDelta": 2062,
+      "action": "BUY",
+      "filedAt": "2026-12-09",
+      "rceptNo": "20261209000475"
+    },
+    {
       "id": "dart-20261207000446",
       "name": "한정훈",
       "position": "상무",
@@ -153,21 +164,10 @@
       "action": "BUY",
       "filedAt": "2026-12-07",
       "rceptNo": "20261207000224"
-    },
-    {
-      "id": "dart-20261207000302",
-      "name": "김대년",
-      "position": "Design 성과리더",
-      "stock": "카카오",
-      "amountKRW": 0,
-      "shareDelta": 101,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000302"
     }
   ],
-  "fetchedAt": "2026-12-17T00:17:55.791Z",
-  "inspected": 4848,
-  "matched": 4829,
+  "fetchedAt": "2026-12-17T06:16:51.167Z",
+  "inspected": 5415,
+  "matched": 5396,
   "source": "DART OpenAPI elestock.json"
 }
