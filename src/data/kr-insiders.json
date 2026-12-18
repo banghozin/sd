@@ -12,17 +12,6 @@
       "rceptNo": "20261217000387"
     },
     {
-      "id": "dart-20261217000575",
-      "name": "안현",
-      "position": "사장",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": 5762,
-      "action": "BUY",
-      "filedAt": "2026-12-17",
-      "rceptNo": "20261217000575"
-    },
-    {
       "id": "dart-20261217000401",
       "name": "김희철",
       "position": "사내이사/CFO",
@@ -43,17 +32,6 @@
       "action": "SELL",
       "filedAt": "2026-12-17",
       "rceptNo": "20261217000391"
-    },
-    {
-      "id": "dart-20261217000579",
-      "name": "이강욱",
-      "position": "담당",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": 1156,
-      "action": "BUY",
-      "filedAt": "2026-12-17",
-      "rceptNo": "20261217000579"
     },
     {
       "id": "dart-20261217000396",
@@ -78,17 +56,6 @@
       "rceptNo": "20261217000379"
     },
     {
-      "id": "dart-20261217000584",
-      "name": "김경훈",
-      "position": "연구위원",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": 100,
-      "action": "BUY",
-      "filedAt": "2026-12-17",
-      "rceptNo": "20261217000584"
-    },
-    {
       "id": "dart-20261215000022",
       "name": "국민연금공단",
       "position": "-",
@@ -109,17 +76,6 @@
       "action": "BUY",
       "filedAt": "2026-12-15",
       "rceptNo": "20261215000185"
-    },
-    {
-      "id": "dart-20261209000475",
-      "name": "이상락",
-      "position": "담당",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": 2062,
-      "action": "BUY",
-      "filedAt": "2026-12-09",
-      "rceptNo": "20261209000475"
     },
     {
       "id": "dart-20261207000446",
@@ -164,10 +120,54 @@
       "action": "BUY",
       "filedAt": "2026-12-07",
       "rceptNo": "20261207000277"
+    },
+    {
+      "id": "dart-20261207000272",
+      "name": "김준호",
+      "position": "PA전략 성과리더",
+      "stock": "카카오",
+      "amountKRW": 0,
+      "shareDelta": 101,
+      "action": "BUY",
+      "filedAt": "2026-12-07",
+      "rceptNo": "20261207000272"
+    },
+    {
+      "id": "dart-20261207000266",
+      "name": "장정환",
+      "position": "프로덕트테크보드\n성과리더",
+      "stock": "카카오",
+      "amountKRW": 0,
+      "shareDelta": 101,
+      "action": "BUY",
+      "filedAt": "2026-12-07",
+      "rceptNo": "20261207000266"
+    },
+    {
+      "id": "dart-20261207000258",
+      "name": "김춘호",
+      "position": "프로덕트테크보드\n 성과리더",
+      "stock": "카카오",
+      "amountKRW": 0,
+      "shareDelta": 101,
+      "action": "BUY",
+      "filedAt": "2026-12-07",
+      "rceptNo": "20261207000258"
+    },
+    {
+      "id": "dart-20261207000253",
+      "name": "윤종현",
+      "position": "프로덕트테크보드 성과리더",
+      "stock": "카카오",
+      "amountKRW": 0,
+      "shareDelta": 101,
+      "action": "BUY",
+      "filedAt": "2026-12-07",
+      "rceptNo": "20261207000253"
     }
   ],
-  "fetchedAt": "2026-12-18T12:18:53.974Z",
-  "inspected": 5421,
-  "matched": 5402,
+  "fetchedAt": "2026-12-18T18:18:21.195Z",
+  "inspected": 4849,
+  "matched": 4830,
   "source": "DART OpenAPI elestock.json"
 }
