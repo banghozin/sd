@@ -1,6 +1,17 @@
 {
   "trades": [
     {
+      "id": "dart-20261221000162",
+      "name": "강재신",
+      "position": "상무",
+      "stock": "하나금융지주",
+      "amountKRW": 0,
+      "shareDelta": 300,
+      "action": "BUY",
+      "filedAt": "2026-12-21",
+      "rceptNo": "20261221000162"
+    },
+    {
       "id": "dart-20261217000387",
       "name": "유봉석",
       "position": "CRO",
@@ -153,21 +164,10 @@
       "action": "BUY",
       "filedAt": "2026-12-07",
       "rceptNo": "20261207000284"
-    },
-    {
-      "id": "dart-20261207000277",
-      "name": "정혜윤",
-      "position": "임원인사 성과리더",
-      "stock": "카카오",
-      "amountKRW": 0,
-      "shareDelta": 101,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000277"
     }
   ],
-  "fetchedAt": "2026-12-19T12:16:53.116Z",
-  "inspected": 5419,
-  "matched": 5400,
+  "fetchedAt": "2026-12-21T06:18:14.266Z",
+  "inspected": 5420,
+  "matched": 5401,
   "source": "DART OpenAPI elestock.json"
 }
