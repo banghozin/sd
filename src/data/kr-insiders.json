@@ -1,6 +1,17 @@
 {
   "trades": [
     {
+      "id": "dart-20261229000121",
+      "name": "박성열",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 4,
+      "action": "BUY",
+      "filedAt": "2026-12-29",
+      "rceptNo": "20261229000121"
+    },
+    {
       "id": "dart-20261228000181",
       "name": "김경륜",
       "position": "상무",
@@ -153,21 +164,10 @@
       "action": "BUY",
       "filedAt": "2026-12-07",
       "rceptNo": "20261207000446"
-    },
-    {
-      "id": "dart-20261207000289",
-      "name": "이재승",
-      "position": "지역협력 성과리더",
-      "stock": "카카오",
-      "amountKRW": 0,
-      "shareDelta": 101,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000289"
     }
   ],
-  "fetchedAt": "2026-12-28T06:18:47.158Z",
-  "inspected": 5418,
-  "matched": 5399,
+  "fetchedAt": "2026-12-29T06:18:57.708Z",
+  "inspected": 5419,
+  "matched": 5400,
   "source": "DART OpenAPI elestock.json"
 }
