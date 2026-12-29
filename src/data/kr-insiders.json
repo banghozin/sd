@@ -1,6 +1,28 @@
 {
   "trades": [
     {
+      "id": "dart-20261229000479",
+      "name": "이정안",
+      "position": "리더",
+      "stock": "NAVER",
+      "amountKRW": 0,
+      "shareDelta": -2112,
+      "action": "SELL",
+      "filedAt": "2026-12-29",
+      "rceptNo": "20261229000479"
+    },
+    {
+      "id": "dart-20261229000487",
+      "name": "하재영",
+      "position": "리더",
+      "stock": "NAVER",
+      "amountKRW": 0,
+      "shareDelta": 149,
+      "action": "BUY",
+      "filedAt": "2026-12-29",
+      "rceptNo": "20261229000487"
+    },
+    {
       "id": "dart-20261229000121",
       "name": "박성열",
       "position": "상무",
@@ -142,32 +164,10 @@
       "action": "BUY",
       "filedAt": "2026-12-15",
       "rceptNo": "20261215000185"
-    },
-    {
-      "id": "dart-20261209000475",
-      "name": "이상락",
-      "position": "담당",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": 2062,
-      "action": "BUY",
-      "filedAt": "2026-12-09",
-      "rceptNo": "20261209000475"
-    },
-    {
-      "id": "dart-20261207000446",
-      "name": "한정훈",
-      "position": "상무",
-      "stock": "삼성전자",
-      "amountKRW": 0,
-      "shareDelta": 1150,
-      "action": "BUY",
-      "filedAt": "2026-12-07",
-      "rceptNo": "20261207000446"
     }
   ],
-  "fetchedAt": "2026-12-29T06:18:57.708Z",
-  "inspected": 5419,
-  "matched": 5400,
+  "fetchedAt": "2026-12-29T12:17:03.209Z",
+  "inspected": 5421,
+  "matched": 5402,
   "source": "DART OpenAPI elestock.json"
 }
