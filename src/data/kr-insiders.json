@@ -23,17 +23,6 @@
       "rceptNo": "20261230001039"
     },
     {
-      "id": "dart-20261230000787",
-      "name": "김성한",
-      "position": "담당",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": -300,
-      "action": "SELL",
-      "filedAt": "2026-12-30",
-      "rceptNo": "20261230000787"
-    },
-    {
       "id": "dart-20261230001029",
       "name": "박성린",
       "position": "상무",
@@ -111,17 +100,6 @@
       "rceptNo": "20261217000387"
     },
     {
-      "id": "dart-20261217000575",
-      "name": "안현",
-      "position": "사장",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": 5762,
-      "action": "BUY",
-      "filedAt": "2026-12-17",
-      "rceptNo": "20261217000575"
-    },
-    {
       "id": "dart-20261217000401",
       "name": "김희철",
       "position": "사내이사/CFO",
@@ -144,17 +122,6 @@
       "rceptNo": "20261217000391"
     },
     {
-      "id": "dart-20261217000579",
-      "name": "이강욱",
-      "position": "담당",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": 1156,
-      "action": "BUY",
-      "filedAt": "2026-12-17",
-      "rceptNo": "20261217000579"
-    },
-    {
       "id": "dart-20261217000396",
       "name": "박준성",
       "position": "리더",
@@ -164,10 +131,43 @@
       "action": "BUY",
       "filedAt": "2026-12-17",
       "rceptNo": "20261217000396"
+    },
+    {
+      "id": "dart-20261217000379",
+      "name": "현동석",
+      "position": "리더",
+      "stock": "NAVER",
+      "amountKRW": 0,
+      "shareDelta": 800,
+      "action": "BUY",
+      "filedAt": "2026-12-17",
+      "rceptNo": "20261217000379"
+    },
+    {
+      "id": "dart-20261215000022",
+      "name": "국민연금공단",
+      "position": "-",
+      "stock": "삼성E&A",
+      "amountKRW": 0,
+      "shareDelta": -40411,
+      "action": "SELL",
+      "filedAt": "2026-12-15",
+      "rceptNo": "20261215000022"
+    },
+    {
+      "id": "dart-20261215000185",
+      "name": "임봉근",
+      "position": "상무",
+      "stock": "삼성전자",
+      "amountKRW": 0,
+      "shareDelta": 17967,
+      "action": "BUY",
+      "filedAt": "2026-12-15",
+      "rceptNo": "20261215000185"
     }
   ],
-  "fetchedAt": "2026-12-30T12:16:50.274Z",
-  "inspected": 5421,
-  "matched": 5402,
+  "fetchedAt": "2026-12-30T18:18:44.481Z",
+  "inspected": 4848,
+  "matched": 4829,
   "source": "DART OpenAPI elestock.json"
 }
