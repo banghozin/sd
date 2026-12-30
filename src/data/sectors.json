@@ -178,8 +178,8 @@
       "market": "KR",
       "changePct": -0.77,
       "changePct1d": -0.77,
-      "changePct1w": -2.28,
-      "changePct1m": -6.17,
+      "changePct1w": -1.54,
+      "changePct1m": -5.46,
       "marketCapBillion": 0,
       "topTickers": [
         "삼성전자",
@@ -223,8 +223,8 @@
       "market": "KR",
       "changePct": -1.47,
       "changePct1d": -1.47,
-      "changePct1w": 1.7,
-      "changePct1m": -2.72,
+      "changePct1w": 2.08,
+      "changePct1m": -2.35,
       "marketCapBillion": 0,
       "topTickers": [
         "KB금융",
@@ -238,8 +238,8 @@
       "market": "KR",
       "changePct": 3.8,
       "changePct1d": 3.8,
-      "changePct1w": 6.61,
-      "changePct1m": 8.24,
+      "changePct1w": 6.68,
+      "changePct1m": 8.3,
       "marketCapBillion": 0,
       "topTickers": [
         "삼성바이오로직스",
@@ -268,8 +268,8 @@
       "market": "KR",
       "changePct": 2.14,
       "changePct1d": 2.14,
-      "changePct1w": 5.37,
-      "changePct1m": 17.26,
+      "changePct1w": 5.46,
+      "changePct1m": 17.37,
       "marketCapBillion": 0,
       "topTickers": [
         "POSCO홀딩스"
@@ -334,7 +334,7 @@
       "ticker": "228820.KS"
     }
   ],
-  "fetchedAt": "2026-12-30T07:08:36.709Z",
+  "fetchedAt": "2026-12-30T09:08:34.483Z",
   "source": "Yahoo Finance (sector ETF proxies)",
   "count": {
     "total": 22,
