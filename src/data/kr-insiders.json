@@ -56,17 +56,6 @@
       "rceptNo": "20261230001039"
     },
     {
-      "id": "dart-20261230000787",
-      "name": "김성한",
-      "position": "담당",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": -300,
-      "action": "SELL",
-      "filedAt": "2026-12-30",
-      "rceptNo": "20261230000787"
-    },
-    {
       "id": "dart-20261230001029",
       "name": "박성린",
       "position": "상무",
@@ -144,17 +133,6 @@
       "rceptNo": "20261217000387"
     },
     {
-      "id": "dart-20261217000575",
-      "name": "안현",
-      "position": "사장",
-      "stock": "SK하이닉스",
-      "amountKRW": 0,
-      "shareDelta": 5762,
-      "action": "BUY",
-      "filedAt": "2026-12-17",
-      "rceptNo": "20261217000575"
-    },
-    {
       "id": "dart-20261217000401",
       "name": "김희철",
       "position": "사내이사/CFO",
@@ -164,10 +142,32 @@
       "action": "BUY",
       "filedAt": "2026-12-17",
       "rceptNo": "20261217000401"
+    },
+    {
+      "id": "dart-20261217000391",
+      "name": "이정안",
+      "position": "리더",
+      "stock": "NAVER",
+      "amountKRW": 0,
+      "shareDelta": -2112,
+      "action": "SELL",
+      "filedAt": "2026-12-17",
+      "rceptNo": "20261217000391"
+    },
+    {
+      "id": "dart-20261217000396",
+      "name": "박준성",
+      "position": "리더",
+      "stock": "NAVER",
+      "amountKRW": 0,
+      "shareDelta": 1000,
+      "action": "BUY",
+      "filedAt": "2026-12-17",
+      "rceptNo": "20261217000396"
     }
   ],
-  "fetchedAt": "2027-01-02T00:17:54.157Z",
-  "inspected": 5422,
-  "matched": 5403,
+  "fetchedAt": "2027-01-02T12:18:17.612Z",
+  "inspected": 4849,
+  "matched": 4830,
   "source": "DART OpenAPI elestock.json"
 }
